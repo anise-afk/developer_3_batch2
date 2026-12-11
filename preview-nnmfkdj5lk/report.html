@@ -127,6 +127,11 @@ button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px 
 .cert-names { color: var(--muted); font-size: 0.85rem; word-break: break-word; }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 
+.intro-note { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 0 12px 12px 0;
+  padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; font-size: 1.02rem; line-height: 1.55; }
+.intro-note p { margin: 0; }
+.intro-note p + p { color: var(--muted); }
+
 /* Keyword teaser: the blurred rows are fixed placeholder text, never real suggestions. */
 .kw-lock { position: relative; border-radius: 10px; overflow: hidden; }
 .kw-blur { filter: blur(5px); opacity: 0.75; user-select: none; pointer-events: none; }
@@ -177,6 +182,11 @@ footer { color: var(--muted); font-size: 0.8rem; text-align: center; }
     </div>
     <button type="button" class="theme-toggle" id="theme-toggle" hidden>Switch theme</button>
   </header>
+
+  <section class="intro-note" aria-label="About this report">
+    <p>We reviewed <strong>advancedplumbingsystems.com</strong> and found several opportunities that may be affecting customer inquiries, visitor engagement and the overall user experience. This report sets out what we found and what to fix first.</p>
+    <p>We would be happy to walk you through our findings and recommendations.</p>
+  </section>
 
     <section class="card" aria-label="Scores">
     <div class="gauges">
